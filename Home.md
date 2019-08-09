@@ -39,7 +39,7 @@ Bidirectional shifter L->H x4 https://www.ti.com/store/ti/en/p/product?p=CD40109
 https://www.pinterest.co.uk/pin/328270260332034392/?lp=true
 
 # How to build g2core for ArduinoDue + gShield
-
+```
 git clone https://github.com/synthetos/g2.git
 cd g2core
 git submodule init
@@ -52,9 +52,10 @@ bossac -r backup_arduino.bin -p ttyACM0
 stty -F /dev/ttyACM0 1200 hup #clears flash
 stty -F /dev/ttyACM0 9600 # prevents further clear
 bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
+```
 
-https://github.com/synthetos/g2/wiki/Adding-and-Revising-Boards
-https://github.com/synthetos/g2/wiki/Configuring-0.99-Motors
+- https://github.com/synthetos/g2/wiki/Adding-and-Revising-Boards
+- https://github.com/synthetos/g2/wiki/Configuring-0.99-Motors
 
 
 # gShield driver specs:
