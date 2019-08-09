@@ -6,3 +6,63 @@
 - https://codeandlife.com/2012/04/06/level-shifting-101/
 - http://www.hobbytronics.co.uk/mosfet-voltage-level-converter
 - https://www.amazon.co.uk/dp/B07DK6QGHG/ YF08E
+
+# Provisional Part list
+
+Arduino Due
+https://www.amazon.co.uk/dp/B019SXN9WA/
+
+g2core
+https://github.com/synthetos/g2
+
+Custom Shield
+TBD
+
+4x TB6600 standalone
+https://www.amazon.co.uk/dp/B07QH68B9Q/
+
+4x NEMA23 2.8A
+https://www.amazon.co.uk/dp/B01N232M45/ 1.26NM
+
+WorkBee Mechanical frame screw driven 500x750
+https://www.aliexpress.com/item/32910234018.html
+
+Makita RT0701C + mount TBD
+https://www.amazon.co.uk/Makita-RT0700CX4-240-Router-Trimmer/
+
+# Misc parts
+
+Level shifter array x6 http://www.ti.com/product/CD4504B
+Bidirectional shifter x4 http://www.ti.com/product/TXB0104
+Bidirectional shifter L->H x4 https://www.ti.com/store/ti/en/p/product?p=CD40109BE
+
+https://www.pinterest.co.uk/pin/328270260332034392/?lp=true
+
+# How to build g2core for ArduinoDue + gShield
+
+git clone https://github.com/synthetos/g2.git
+cd g2core
+git submodule init
+git submodule update
+git pull --tags
+git checkout 101.03
+cd g2core
+BOARD=gShield make
+bossac -r backup_arduino.bin -p ttyACM0 
+stty -F /dev/ttyACM0 1200 hup #clears flash
+stty -F /dev/ttyACM0 9600 # prevents further clear
+bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
+
+https://github.com/synthetos/g2/wiki/Adding-and-Revising-Boards
+https://github.com/synthetos/g2/wiki/Configuring-0.99-Motors
+
+
+# gShield driver specs:
+
+- 2.5 Amps per winding
+- 12-30 Input Voltage
+- Open Pin Pass Through
+- 8x Microstepping
+- Screw Down Terminal Voltage Input
+- Hardware 3x Axis (x,y,z)
+- 3x Robust TI DRV8818 Stepper Drivers
