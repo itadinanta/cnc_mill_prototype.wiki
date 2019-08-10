@@ -54,3 +54,11 @@ bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
 - Screw Down Terminal Voltage Input
 - Hardware 3x Axis (x,y,z)
 - 3x Robust TI DRV8818 Stepper Drivers
+
+# Related projects for reference
+
+- http://www.hobbycncaustralia.com.au/Instructions/iI74JK02ToEStop.htm
+- https://github.com/cmcgrath5035/G2core-DUE-External-Interfaces/blob/master/Wiki%20Work/Due-pinout_tinyG2_0.2.svg
+- https://github.com/synthetos/g2/wiki/G2core-on-DUE---External-Interfaces
+- https://www.synthetos.com/topics/a-new-shield-for-testing-tinyg2/#post-9584
+- https://github.com/labsud/GTwo
