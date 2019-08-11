@@ -16,6 +16,7 @@
 - 4x NEMA23 2.8A https://www.amazon.co.uk/dp/B01N232M45/ 1.26NM
 - WorkBee Mechanical frame screw driven 500x750 https://www.aliexpress.com/item/32910234018.html
 - Makita RT0701C + mount TBD https://www.amazon.co.uk/Makita-RT0700CX4-240-Router-Trimmer/
+- Schmitt trigger/inverter 3.3v for debouncing https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/schmitt-triggers/74LVT14D.html
 
 # Misc parts
 
