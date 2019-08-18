@@ -44,7 +44,10 @@ bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
 
 - https://github.com/synthetos/g2/wiki/Adding-and-Revising-Boards
 - https://github.com/synthetos/g2/wiki/Configuring-0.99-Motors
-
+```
+$xam=1
+$1pm=3
+```
 
 # gShield driver specs:
 
