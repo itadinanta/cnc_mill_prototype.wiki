@@ -6,6 +6,7 @@
 - https://codeandlife.com/2012/04/06/level-shifting-101/
 - http://www.hobbytronics.co.uk/mosfet-voltage-level-converter
 - https://www.amazon.co.uk/dp/B07DK6QGHG/ YF08E
+- https://www.ti.com/store/ti/en/p/product/?p=CD4504BE
 
 # Provisional Part list
 
