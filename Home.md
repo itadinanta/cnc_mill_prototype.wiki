@@ -6,7 +6,7 @@
 - https://codeandlife.com/2012/04/06/level-shifting-101/
 - http://www.hobbytronics.co.uk/mosfet-voltage-level-converter
 - https://www.amazon.co.uk/dp/B07DK6QGHG/ YF08E
-- https://www.ti.com/store/ti/en/p/product/?p=CD4504BE
+- https://www.ti.com/store/ti/en/p/product/?p=CD4504BE (good)
 
 # Provisional Part list
 
@@ -24,6 +24,10 @@
 - Level shifter array x6 http://www.ti.com/product/CD4504B
 - Bidirectional shifter x4 http://www.ti.com/product/TXB0104
 - Bidirectional shifter L->H x4 https://www.ti.com/store/ti/en/p/product?p=CD40109BE
+
+# PWM control
+- https://www.infineon.com/cms/en/product/power/mosfet/12v-300v-n-channel-power-mosfet/irfz44n/
+
 
 https://www.pinterest.co.uk/pin/328270260332034392/?lp=true
 
