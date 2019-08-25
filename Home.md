@@ -71,3 +71,6 @@ $1pm=3
 - https://github.com/synthetos/g2/wiki/G2core-on-DUE---External-Interfaces
 - https://www.synthetos.com/topics/a-new-shield-for-testing-tinyg2/#post-9584
 - https://github.com/labsud/GTwo
+
+# PWM drivers
+- http://jenswilly.dk/2012/11/dc-motor-drive-from-3-3-v-mcu/
