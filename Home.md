@@ -56,6 +56,8 @@ $zam=1
 $1pm=3
 $2pm=3
 $3pm=3
+$4pm=3
+$4ma=0
 ```
 
 # gShield driver specs:
