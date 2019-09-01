@@ -33,10 +33,10 @@ https://www.pinterest.co.uk/pin/328270260332034392/?lp=true
 
 # How to build g2core for ArduinoDue + gShield
 ```
-git clone https://github.com/synthetos/g2.git
+git clone --recursive https://github.com/synthetos/g2.git
 cd g2core
-git submodule init
-git submodule update
+#git submodule init
+#git submodule update
 git pull --tags
 git checkout 101.03
 cd g2core
