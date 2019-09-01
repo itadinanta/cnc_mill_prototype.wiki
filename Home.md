@@ -34,12 +34,9 @@ https://www.pinterest.co.uk/pin/328270260332034392/?lp=true
 # How to build g2core for ArduinoDue + gShield
 ```
 git clone --recursive https://github.com/synthetos/g2.git
-cd g2core
-#git submodule init
-#git submodule update
+cd g2/g2core
 git pull --tags
 git checkout 101.03
-cd g2core
 BOARD=gShield make
 sudo apt install bossa-cli
 stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb 
