@@ -41,6 +41,8 @@ git pull --tags
 git checkout 101.03
 cd g2core
 BOARD=gShield make
+sudo apt install bossa-cli
+stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb 
 bossac -r backup_arduino.bin -p ttyACM0 
 stty -F /dev/ttyACM0 1200 hup #clears flash
 stty -F /dev/ttyACM0 9600 # prevents further clear
