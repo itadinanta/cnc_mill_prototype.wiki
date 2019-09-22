@@ -43,7 +43,9 @@ stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
 bossac -r backup_arduino.bin -p ttyACM0 
 stty -F /dev/ttyACM0 1200 hup #clears flash
 stty -F /dev/ttyACM0 9600 # prevents further clear
-bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
+# bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/gShield/g2core.bin
+bossac  --port=ttyACM0  -U true -e -w -v -i -b -R ./bin/itadinantaWorkBee-itadinantaWorkBee/g2core.bin
+
 ```
 
 - https://github.com/synthetos/g2/wiki/Adding-and-Revising-Boards
